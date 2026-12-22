@@ -5,8 +5,8 @@
 [![Version](https://img.shields.io/github/v/release/cdouglasnet/Date-Relativity-Snippets-For-Alfred?label=Version)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases)
 [![Alfred](https://img.shields.io/badge/Alfred-5%2B-5C1F87)](https://www.alfredapp.com/)
 [![License](https://img.shields.io/github/license/cdouglasnet/Date-Relativity-Snippets-For-Alfred?label=License)](LICENSE)
-[![v0.0.1 downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/v0.0.1/Date.Relativity.alfredsnippets?label=v0.0.1%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases/tag/v0.0.1)
-[![v0.0.1 release downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/v0.0.1/total?label=v0.0.1%20release%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases/tag/v0.0.1)
+[![All-time downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/total?label=All-time%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases)
+[![Latest release downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/latest/total?label=Latest%20release%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases/latest)
 
 ## Using the snippets
 
