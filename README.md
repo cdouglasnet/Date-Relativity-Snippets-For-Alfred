@@ -2,12 +2,11 @@
 # Date-Relativity
 ## Snippets For Alfred - Fast Date Calculation Via Snippets
 
-[![Production Release](https://img.shields.io/github/actions/workflow/status/cdouglasnet/Date-Relativity-Snippets-For-Alfred/ci.yml?branch=main&label=Production%20Release)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/actions/workflows/ci.yml?query=branch%3Amain)
 [![Version](https://img.shields.io/github/v/release/cdouglasnet/Date-Relativity-Snippets-For-Alfred?label=Version)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases)
 [![Alfred](https://img.shields.io/badge/Alfred-5%2B-5C1F87)](https://www.alfredapp.com/)
 [![License](https://img.shields.io/github/license/cdouglasnet/Date-Relativity-Snippets-For-Alfred?label=License)](LICENSE)
-[![counter](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/latest/total)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases)
-[![counter](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/total)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases)
+[![v0.0.1 downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/v0.0.1/Date.Relativity.alfredsnippets?label=v0.0.1%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases/tag/v0.0.1)
+[![v0.0.1 release downloads](https://img.shields.io/github/downloads/cdouglasnet/Date-Relativity-Snippets-For-Alfred/v0.0.1/total?label=v0.0.1%20release%20downloads)](https://github.com/cdouglasnet/Date-Relativity-Snippets-For-Alfred/releases/tag/v0.0.1)
 
 ## Using the snippets
 
