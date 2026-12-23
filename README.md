@@ -19,7 +19,7 @@ keyword prefix, so add `xx` before a keyword to trigger it. For example:
 | `xx//`  | Today’s date                 | 12/22/26 |
 | `xx3d`  | The date 3 days from today   | 12/25/26 |
 | `xx4w`  | The date 4 weeks from today  | 1/19/27  |
-| `xx4m`  | The date 4 months from today | 12/22/30 |
+| `xx4m`  | The date 4 months from today | 4/22/27  |
 | `xx4y`  | The date 4 years from today  | 12/22/30 |
 | `xxp3d` | The date 3 days ago          | 12/19/26 |
 
